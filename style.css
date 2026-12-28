@@ -35,3 +35,67 @@ section[id]{scroll-margin-top:90px}
  .hero-actions{gap:18px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Kashyap Cookies — espresso, champagne gold and warm cream */
+:root {
+ --cream:#190f0b; --paper:#fff4e1; --ink:#f8e8ce;
+ --brown:#422717; --caramel:#efc47e; --terra:#c18a4e;
+ --muted:#d3bc9e; --line:#62452b;
+ --espresso:#190d08; --gold:#efc47e; --cream-text:#fff1d8;
+ --gold-metal:linear-gradient(120deg,#a66a27 0%,#f6d796 28%,#cb9145 56%,#ffe0a3 78%,#ac702d 100%);
+}
+body{background:var(--espresso);color:var(--cream-text)}
+.announcement{background:#100805;color:#f5d396;border-bottom:1px solid #694721}
+.announcement span{color:var(--gold)}
+.site-header{background:rgba(25,13,8,.97);border-bottom:1px solid #614423;color:var(--cream-text)}
+.brand{color:var(--gold)}
+.brand small{color:#d4bd99}
+.brand-mark{display:grid;place-items:center;width:46px;height:46px;border:1px solid #d7a85e;border-radius:50%;font:600 19px 'Playfair Display',serif;color:#f2ca83;box-shadow:inset 0 0 0 3px #21120b,inset 0 0 0 4px #9d7037}
+.brand-mark span{display:none}
+nav,.site-header nav a{color:#e9d6b8}
+nav a:hover,.text-link:hover{color:var(--gold)}
+.cart-button{border-color:#b58a4c;color:var(--cream-text);cursor:pointer}
+.cart-button span{background:#eac17d;color:#241307}
+.hero{background:radial-gradient(ellipse at 75% 28%,#49301a 0%,transparent 45%),radial-gradient(ellipse at 5% 80%,#301a0e 0%,transparent 55%),#190d08}
+.hero h1,.section-heading h2,.path-content h2,.story h2,.custom-intro h2{color:var(--cream-text)}
+.hero h1 em,h2 em,.quote-band em{color:var(--gold)}
+.eyebrow,.hero-note span,.brand-mark{color:var(--gold)}
+.hero-copy>p,.section-heading>p,.story p,.custom-intro>p{color:#d6c1a4}
+.hero-note,.form-foot{color:#c6af90}
+.hero-photo{border:2px solid #bc8a48;box-shadow:0 20px 48px #09040288}
+.round-stamp{background:var(--gold-metal);color:#281508;border:1px solid #ffe0a0}
+.photo-caption{background:#26150b;color:#f4d297;border:1px solid #9d713a}
+.btn-dark,.cart-bottom .btn{background:var(--gold-metal);color:#241207}
+.btn-dark:hover{background:#f5cf8b}
+.text-link{border-color:#a27841;color:#f0c783}
+.promise-strip,footer{background:#28170d;border-block:1px solid #594022}
+.promise-strip div,footer p,footer>small,footer div{color:#dfc8a8}
+.promise-strip b{color:var(--gold)}
+.collection{background:#1c100a}
+.product-card{background:linear-gradient(145deg,#352013,#24140c);border:1px solid #694a2a;box-shadow:0 8px 24px #0c05053b}
+.product-card h3,.product-foot b{color:#f9e4bf}
+.product-card p,.product-foot small{color:#cfb797}
+.product-image{background-color:#58391e}
+.product-tag{background:#28170ee8;color:#f6d79e;border:1px solid #af8549;border-radius:5px}
+.add-btn,.filters button{border-color:#a27b44;color:#f1cb89}
+.add-btn:hover,.filters button[aria-pressed=true]{background:#e7bb71;color:#241207;border-color:#e7bb71}
+.path-now{background:#513018;color:#fff0d4}
+.path-event{background:#342013;color:#fff0d4;border:1px solid #694a2a}
+.path-event h2 em,.path-content h2 em{color:var(--gold)}
+.btn-light{background:#f4d59e;color:#28160b}
+.discount-note,.discount-note b{color:#f0c47e}
+.custom-section{background:#f8ecd6;color:#29180e}
+.custom-intro h2{color:#29180e}
+.custom-intro h2 em,.custom-intro .eyebrow,.custom-benefit{color:#8a5423}
+.custom-intro>p,.custom-benefit span{color:#694b31}
+.custom-form label{color:#513821}
+.custom-form input,.custom-form select,.custom-form textarea{background:#fff8eb;border-color:#c9ad85;color:#29180e}
+.custom-form .form-foot{color:#71583e}
+.quote-band{background:#2d180d;border-block:1px solid #694a2a}
+.cart-drawer{background:#25150d;color:#f9e6c6}
+.cart-line small,.cart-bottom p,.empty-cart,.drawer-head h3 span{color:#d2b996}
+.close-btn,.qty-controls button{color:#f4d39a}
+footer .brand,footer a{color:#eac382}
+:focus-visible{outline-color:#eec47f!important}
+@media(max-width:600px){.brand-mark{width:38px;height:38px;font-size:16px}.brand small{letter-spacing:.8px}}
